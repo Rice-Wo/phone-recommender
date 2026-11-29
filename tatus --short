@@ -1,0 +1,18 @@
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/raw/DATA_LICENSE.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/raw/innoreviews-soc-ranking-2026-11-09.csv', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/scripts/01_clean_old_phone.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/scripts/02_phone_to_csv.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/scripts/03_clean_csv.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/scripts/04_match_soc_score.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'data/scripts/05_csv_to_db.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'main.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'pyproject.toml', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/phone_recommender/catalog/__init__.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/phone_recommender/catalog/model.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'src/phone_recommender/catalog/repository.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/test_catalog.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'uv.lock', LF will be replaced by CRLF the next time Git touches it
+ README.md | 11 [32m++++++++++[m[31m-[m
+ 1 file changed, 10 insertions(+), 1 deletion(-)
