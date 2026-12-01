@@ -31,7 +31,8 @@ def create_schema(conn: sqlite3.Connection) -> None:
             display_size_inch REAL,
             display_ppi REAL,
             soc_score REAL,
-            normalized_soc_score REAL
+            normalized_soc_score REAL,
+            cameras TEXT
         );
     """)
 

@@ -56,6 +56,7 @@ def _row_to_phone(row: sqlite3.Row) -> Phone:
         display_ppi=row["display_ppi"],
         soc_score=row["soc_score"],
         normalized_soc_score=row["normalized_soc_score"],
+        cameras=row["cameras"],
     )
 
 
