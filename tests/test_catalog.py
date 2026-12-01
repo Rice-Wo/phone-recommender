@@ -24,6 +24,10 @@ class TestCatalog(unittest.TestCase):
         # 驗證 @dataclass(frozen=True) 確實阻擋修改
         with self.assertRaises(FrozenInstanceError):
             first.brand = "FakeBrand"  # type: ignore[misc]
+        # 驗證補齊後的 storage_options_gb 與 cameras 欄位
+        self.assertTrue(all(len(p.storage_options_gb) > 0 for p in phones))
+        self.assertGreater(sum(1 for p in phones if p.cameras is not None), 0)
+        self.assertTrue(all(p.cameras is None or isinstance(p.cameras, str) for p in phones))
 
     def test_get_by_slug(self):
         """驗證主鍵單筆查詢與查無資料時的 None 回傳"""

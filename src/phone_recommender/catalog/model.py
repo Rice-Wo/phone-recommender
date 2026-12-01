@@ -21,3 +21,4 @@ class Phone:
     display_ppi: Optional[float]
     soc_score: Optional[float]
     normalized_soc_score: Optional[float]
+    cameras: Optional[str] = None
