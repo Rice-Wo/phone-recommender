@@ -1,0 +1,127 @@
+:root{--ink:#40334f;--purple:#795d8d;--soft:#eae2f3;--gold:#eeb96b}
+.stApp{background:radial-gradient(ellipse at 8% 25%,#eee7f7 0,transparent 35%),radial-gradient(ellipse at 94% 85%,#e9e0f3 0,transparent 32%),#f7f5fc;color:var(--ink)}
+[data-testid="stHeader"]{background:transparent}
+.block-container{max-width:1160px;padding:2.8rem 2rem 3rem}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.19em;font-size:21px;color:#614875}.brand small{font-size:11px;font-weight:500;letter-spacing:.1em;color:#877692}.brandmark{display:grid;place-items:center;width:38px;height:38px;border-radius:13px;background:#795d8d;color:#fff;font-size:22px;box-shadow:0 4px 12px #795d8d25}
+.eyebrow{font-size:11px;letter-spacing:.24em;font-weight:700;color:#9278a8;margin:12px 0}.hero-title{font-size:clamp(30px,4vw,52px);font-weight:850;letter-spacing:-.045em;line-height:1.22;margin:0;color:#463453}.hero-title em{font-style:normal;color:#795d8d}.sub{font-size:15px;color:#73627e;line-height:1.9;margin:12px 0 20px}.tiny{font-size:12px;color:#776583;line-height:1.65}.hero-art{position:relative;display:grid;place-items:center;min-height:340px;isolation:isolate}.hero-art:before{content:"";position:absolute;width:76%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff9 0,#e5d9f1 69%,transparent 70%);z-index:-1}.hero-art img{width:100%;max-width:570px;filter:drop-shadow(0 17px 20px #795d8d12);animation:float 4s ease-in-out infinite}.hero-art .star{position:absolute;color:#eeb96b;font-size:36px;animation:twinkle 3s ease-in-out infinite}.star.a{top:13%;left:16%}.star.b{right:10%;top:23%;font-size:26px;animation-delay:-1s}.star.c{right:19%;bottom:12%;font-size:18px;animation-delay:-2s}@keyframes float{50%{transform:translateY(-13px)}}@keyframes twinkle{50%{opacity:.35;transform:scale(.8)}}
+.orbit{position:relative;height:170px;max-width:360px;margin:0 auto 12px;perspective:550px}.orbit:before{content:"";position:absolute;left:5%;right:5%;top:55px;height:60px;border:1.5px dashed #bda8d2;border-radius:50%;transform:rotate(-10deg)}.phone{position:absolute;left:calc(50% - 35px);top:10px;width:70px;height:134px;border-radius:15px;border:2px solid #9b82b0;background:#dcd0ed;box-shadow:inset 0 0 0 5px #ffffff38,0 12px 22px #6c4c8820;animation:orbit 7s linear infinite}.phone:before{content:"";position:absolute;top:11px;left:calc(50% - 3px);width:6px;height:6px;border-radius:50%;background:#927ba8}.phone:after{content:"";position:absolute;bottom:10px;left:30%;width:40%;height:3px;background:#927ba8;border-radius:5px}.phone.p2{background:#c5d7eb;border-color:#819ab8;animation-delay:-2.333s}.phone.p3{background:#e1cde9;animation-delay:-4.666s}.orbit:hover .phone{animation-play-state:paused}.orbit:hover .phone:hover{outline:3px solid #f2c575;cursor:default}@keyframes orbit{0%,100%{transform:translateX(-108px) translateY(7px) scale(.83) rotate(-13deg);z-index:2}25%{transform:translateX(0) translateY(-17px) scale(.65);z-index:1}50%{transform:translateX(108px) translateY(7px) scale(.83) rotate(13deg);z-index:2}75%{transform:translateX(0) translateY(22px) scale(1.07);z-index:3}}
+.progressline{display:flex;gap:8px;margin:12px 0 22px}.progressline span{height:4px;flex:1;border-radius:8px;background:#e1d8ed}.progressline .on{background:#9a7db6}.question{text-align:center;background:#fff;border:1px solid #e0d4ed;border-radius:24px;padding:20px 24px;color:#483655;font-size:clamp(20px,3vw,30px);font-weight:750;box-shadow:0 8px 25px #795d8d09;position:relative}.question:after{content:"";position:absolute;bottom:-9px;left:calc(50% - 8px);width:16px;height:16px;background:white;border-right:1px solid #e0d4ed;border-bottom:1px solid #e0d4ed;transform:rotate(45deg)}.qhint{text-align:center;color:#82718f;font-size:14px;margin:17px 0}.portrait{text-align:center}.portrait img{width:min(100%,235px);animation:float 4s ease-in-out infinite}.portrait.small img{width:min(100%,190px)}
+[data-testid="stButton"] button{border-radius:15px;min-height:48px;font-weight:650;transition:transform .18s,box-shadow .18s;border-color:#cfbfdf}[data-testid="stButton"] button:hover{transform:translateY(-2px);box-shadow:0 5px 18px #795d8d20}[data-testid="stButton"] button[kind="primary"]{background:#795d8d;color:white;border-color:#795d8d;min-height:55px}.st-key-yes button,.st-key-no button{min-height:105px!important;font-size:22px!important}.st-key-start button{min-height:60px!important}.st-key-start button p{font-size:20px}.st-key-guide button{min-height:36px;background:transparent;border:0}.stTextArea textarea{border-radius:14px!important;line-height:1.7}.stTextArea label{font-weight:600}.result-head{font-size:30px;font-weight:800;margin:0;color:#514060}.result-card{background:#fff;border:1px solid #dfd3eb;border-radius:23px;padding:22px;box-shadow:0 10px 35px #674a7d0d;margin:8px 0}.model-name{font-size:28px;font-weight:800;color:#514060}.tag{display:inline-block;padding:5px 11px;border-radius:20px;background:#fff1d9;color:#865c23;font-size:12px;font-weight:700}.price{font-size:21px;font-weight:700;color:#795d8d;margin:6px 0 15px}.spec{display:flex;justify-content:space-between;font-size:13px;margin:8px 0 4px;color:#73627e}.bar{height:7px;border-radius:10px;background:#eee7f5;overflow:hidden}.bar i{display:block;background:linear-gradient(90deg,#b39acb,#795d8d);height:100%;border-radius:10px}.alt{background:#fff;border:1px solid #e1d7ea;border-radius:15px;padding:15px;min-height:96px}.alt strong{font-size:17px;color:#514060}.footer{text-align:center;color:#877692;font-size:11px;margin:36px 0 0;letter-spacing:.08em}.divider{border-top:1px solid #e4daee;margin:18px 0}.center{text-align:center}.mini-phone{width:60px;height:110px;margin:5px auto 10px;background:linear-gradient(145deg,#e2d4ee,#aaa0d2);border:2px solid #8d75a5;border-radius:13px;box-shadow:inset 0 0 0 5px #fff3}.mini-phone:before{content:"••";display:block;color:#69557d;letter-spacing:3px;margin:6px 9px}
+@media(max-width:640px){.block-container{padding:1.5rem 1rem}.hero-art{min-height:230px}.hero-art img{max-width:340px}.hero-title{font-size:34px}.orbit{height:155px}.question{padding:16px}.portrait img{max-width:180px}.st-key-yes button,.st-key-no button{min-height:60px!important}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+/* 需求判斷頁的按鈕文字 */
+.st-key-yes button p,
+.st-key-no button p {
+    font-size: 32px !important;
+    font-weight: 700 !important;
+}
+.st-key-yes button,
+.st-key-no button {
+    transition: all 0.25s ease;
+}
+
+.st-key-yes button:hover,
+.st-key-no button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px #795D8D40;
+    outline: 2px solid #F5BE6D;
+}
+/* 諾亞表情容器 */
+.noah-expression {
+    position: relative;
+    width: 100%;
+    max-width: 320px;
+    margin: auto;
+}
+
+/* 兩張圖片的基本設定 */
+.noah-expression img {
+    width: 100%;
+    display: block;
+    transition: opacity 0.2s ease;
+}
+
+/* 預設顯示笑臉 */
+.noah-normal {
+    opacity: 1;
+}
+
+/* 思考表情重疊在笑臉上 */
+.noah-thinking2 {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    object-fit: contain;
+    opacity: 0;
+}
+
+/* 滑鼠碰到是或否：隱藏笑臉 */
+body:has(.st-key-yes button:hover) .noah-normal,
+body:has(.st-key-no button:hover) .noah-normal {
+    opacity: 0;
+}
+
+/* 滑鼠碰到是或否：顯示思考表情 */
+body:has(.st-key-yes button:hover) .noah-thinking2,
+body:has(.st-key-no button:hover) .noah-thinking2 {
+    opacity: 1;
+}
+/* 諾亞表情切換容器 */
+.noah-expression {
+    position: relative;
+    width: 100%;
+    max-width: 320px;
+    margin: auto;
+}
+
+.noah-expression img {
+    width: 100%;
+    display: block;
+    object-fit: contain;
+}
+
+/* 預設笑臉 */
+.noah-expression .noah-normal {
+    position: relative;
+    opacity: 1;
+}
+
+/* 隱藏思考圖，並重疊在笑臉上 */
+.noah-expression .noah-thinking {
+    position: absolute !important;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+}
+
+/* 滑鼠停在是或否時 */
+body:has(.st-key-yes button:hover) .noah-normal,
+body:has(.st-key-no button:hover) .noah-normal {
+    opacity: 0;
+}
+
+body:has(.st-key-yes button:hover) .noah-thinking,
+body:has(.st-key-no button:hover) .noah-thinking {
+    opacity: 1;
+}
+/* 諾亞表情切換容器的漂浮動畫 */
+.noah-expression {
+    animation: expressionFloat 3s ease-in-out infinite;
+}
+
+@keyframes expressionFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* 表情切換過渡效果 */
+.noah-expression img {
+    transition: opacity 0.15s ease;
+}
