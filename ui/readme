@@ -1,0 +1,69 @@
+# NOAH｜手機推薦精靈
+
+## Module E — UI & System Integration
+
+### 1. 模組介紹
+
+使用 Streamlit 建立互動式手機推薦介面，負責使用者操作流程、視覺設計、跨模組串接及推薦結果呈現，透過精靈角色 NOAH 引導使用者探索自身需求。
+
+### 2. 主要功能
+
+- 角色互動與動畫呈現
+- 自然語言輸入及引導式問答
+- 需求標籤與願望確認
+- 推薦結果與適合度視覺化
+- 手機詳細資訊及規格比較
+- 規則式推薦評語轉換
+- 個人檔案建立與切換
+- 歷史偏好與互動回饋呈現
+- 訪客模式及臨時需求模式
+
+### 3. 開發工具
+
+- Python
+- Streamlit
+- HTML / CSS
+- SQLite
+
+### 4. 檔案說明
+
+| 檔案 | 功能 |
+|---|---|
+| `main.py` | 主介面、頁面切換及互動流程 |
+| `style.css` | 視覺設計、排版及動畫 |
+| `question_config.py` | 問答內容與選項設定 |
+| `integration_service.py` | 推薦系統與語言模型串接 |
+| `profile_service.py` | 使用者偏好及互動學習串接 |
+| `demo_service.py` | 需求標籤與示意推薦 |
+| `assets/` | 角色圖片及視覺素材 |
+| `test_service.py` | 服務串接測試 |
+| `test_llm_service.py` | 語言模型串接測試 |
+
+### 5. 套件安裝
+
+於專案根目錄執行：
+
+    uv add streamlit
+
+或使用 pip 安裝：
+
+    py -m pip install streamlit
+
+### 6. 執行方式
+
+於專案根目錄開啟 PowerShell，輸入：
+
+    $env:PYTHONPATH = "src"
+    uv run streamlit run ui/main.py
+
+亦可使用本機 Python 環境執行：
+
+    $env:PYTHONPATH = "src"
+    py -m streamlit run ui/main.py
+
+### 7. 注意事項
+
+- 本模組須搭配專案其他模組及手機資料庫使用。
+- 自然語言解析功能須啟動對應的 LLM 服務。
+- 個人檔案目前為免密碼的展示用設計。
+- 使用者資料儲存於本機，不上傳至 GitHub。
